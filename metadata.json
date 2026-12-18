@@ -1,0 +1,6 @@
+{
+  "name": "DXF Custom Files",
+  "description": "Ahsan Murtaza CNC DXF Files, Custom Files & Metal Laser Art serving Gujar Khan, Rawalpindi & Worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
